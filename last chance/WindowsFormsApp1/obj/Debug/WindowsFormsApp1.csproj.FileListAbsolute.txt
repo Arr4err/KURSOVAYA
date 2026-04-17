@@ -1,0 +1,50 @@
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+C:\Users\Artur\source\repos\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Artur\OneDrive\Desktop\WindowsFormsApp1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+D:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+D:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+D:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+D:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+D:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+D:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+D:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+D:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+D:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+F:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+F:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+F:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+F:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+F:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Form1.resources
+F:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+F:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+F:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+F:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+F:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+E:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+E:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+E:\last chance\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+E:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.AssemblyReference.cache
+E:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+E:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.GenerateResource.cache
+E:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.csproj.CoreCompileInputs.cache
+E:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+E:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb
+E:\last chance\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.LoginForm.resources
